@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: arham-connect-server
+    runtime: docker
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ArhamConnect__RequireHttpsRedirect
+        value: "false"
+      - key: ArhamConnect__DatabasePath
+        value: /app/data/arhamconnect.db

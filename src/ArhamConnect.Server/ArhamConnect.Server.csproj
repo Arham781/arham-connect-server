@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ArhamConnect.Server</AssemblyName>
+    <RootNamespace>ArhamConnect.Server</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Arham Khan</Authors>
+    <Company>Arham Connect</Company>
+    <Product>Arham Connect Signaling &amp; Relay Server</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArhamConnect.Core\ArhamConnect.Core.csproj" />
+  </ItemGroup>
+</Project>

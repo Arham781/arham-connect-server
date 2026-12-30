@@ -1,0 +1,37 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "connect.yourdomain.com",
+  "Urls": "http://0.0.0.0:8080",
+  "ArhamConnect": {
+    "DatabasePath": "/app/data/arhamconnect.db",
+    "LatestClientVersion": "1.0.0",
+    "MinimumClientVersion": "1.0.0",
+    "InstallerDownloadUrl": "https://connect.yourdomain.com/downloads/ArhamConnect-Setup-1.0.0-x64.exe",
+    "ReleaseNotes": "Arham Connect v1.0.0 production release.",
+    "RequireHttpsRedirect": true,
+    "MaxRelayBytesPerMessage": 12582912,
+    "RateLimitPerMinute": 120,
+    "AllowedOrigins": [
+      "https://connect.yourdomain.com"
+    ],
+    "StunServers": [
+      "stun:stun.l.google.com:19302",
+      "stun:turn.yourdomain.com:3478"
+    ],
+    "Turn": {
+      "Enabled": true,
+      "Urls": [
+        "turn:turn.yourdomain.com:3478?transport=udp",
+        "turn:turn.yourdomain.com:3478?transport=tcp",
+        "turns:turn.yourdomain.com:5349?transport=tcp"
+      ],
+      "SharedSecret": "REPLACE_WITH_64_CHAR_RANDOM_SECRET_FROM_COTURN",
+      "CredentialTtlSeconds": 3600
+    }
+  }
+}

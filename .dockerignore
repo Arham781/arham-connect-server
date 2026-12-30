@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+publish/
+installer/Output/
+src/ArhamConnect.Server/wwwroot/downloads/*.exe
+src/ArhamConnect.Server/data/
+tests/
+.git/
+*.user
+*.suo

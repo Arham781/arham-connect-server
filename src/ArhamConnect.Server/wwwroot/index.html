@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arham Connect — Connect. Control. Collaborate.</title>
+  <meta name="description" content="Arham Connect is a secure, fast, commercial-grade remote desktop application for Windows 10 and 11. End-to-end encrypted screen sharing, control, chat, and file transfer." />
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="assets/arham-logo.png" alt="Arham Connect logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">ARHAM CONNECT</span>
+          <span class="brand-tagline">Connect. Control. Collaborate.</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#security">Security</a>
+        <a href="#download">Download</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+      </nav>
+      <a href="#download" class="btn btn-primary btn-sm">Download Free</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home -->
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill">
+            <span class="dot"></span>
+            <span id="serverStatusText">End-to-End Encrypted • Windows 10 &amp; 11 (64-bit)</span>
+          </div>
+          <h1>Remote Desktop Made <span class="gradient-text">Effortless &amp; Secure</span></h1>
+          <p class="hero-subtitle">
+            Connect to another computer in seconds with a unique 9-digit Partner ID and one-time password.
+            Stream screens in crisp quality, share files with SHA-256 verification, collaborate via live chat,
+            and keep total control with explicit consent.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download for Windows
+            </a>
+            <a href="#how-it-works" class="btn btn-ghost btn-lg">See How It Works</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>AES-256-GCM</strong>
+              <span>End-to-End Encrypted</span>
+            </div>
+            <div class="stat">
+              <strong>ECDH P-256</strong>
+              <span>Ephemeral Keys</span>
+            </div>
+            <div class="stat">
+              <strong id="onlinePeersStat">—</strong>
+              <span>Peers Online Now</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-mockup">
+          <div class="mock-window">
+            <div class="mock-titlebar">
+              <div class="mock-brand">
+                <img src="assets/arham-logo.png" alt="" width="20" height="20" />
+                <span>ARHAM CONNECT</span>
+              </div>
+              <div class="mock-dots"><span></span><span></span><span></span></div>
+            </div>
+            <div class="mock-body">
+              <div class="mock-sidebar">
+                <div class="mock-nav active">Home</div>
+                <div class="mock-nav">Remote Control</div>
+                <div class="mock-nav">File Transfer</div>
+                <div class="mock-nav">History</div>
+                <div class="mock-nav">Settings</div>
+                <div class="mock-nav">Contact Me</div>
+              </div>
+              <div class="mock-cards">
+                <div class="mock-card">
+                  <div class="mock-card-title">Allow Remote Control</div>
+                  <div class="mock-label">Your Partner ID</div>
+                  <div class="mock-value">482 910 374</div>
+                  <div class="mock-label">Temporary Password</div>
+                  <div class="mock-value mono">K7xM9pQ2</div>
+                  <div class="mock-badge"><span class="dot"></span> Ready for Secure Connection</div>
+                </div>
+                <div class="mock-card accent">
+                  <div class="mock-card-title">Control Remote Computer</div>
+                  <div class="mock-input">Partner ID: 739 204 118</div>
+                  <div class="mock-input">Password: ••••••••</div>
+                  <div class="mock-btn">Connect Securely →</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">FEATURES</span>
+          <h2>Everything You Need for Remote Collaboration</h2>
+          <p>Engineered like a premium commercial product with real-time streaming, rock-solid security, and zero clutter.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon-box">🖥️</div>
+            <h3>Low-Latency Screen Streaming</h3>
+            <p>Multi-monitor desktop capture with adaptive resolution scaling, quality presets (Low to Ultra), cursor rendering, and full-screen mode.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">🖱️</div>
+            <h3>Full Mouse &amp; Keyboard Control</h3>
+            <p>Accurate coordinate-mapped Win32 input injection with live allow/deny permission toggles for mouse and keyboard at any moment.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">📁</div>
+            <h3>Verified File Transfer</h3>
+            <p>Upload, download, and drag-and-drop files with 64 KB encrypted chunking, SHA-256 integrity verification, and executable safety warnings.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">📋</div>
+            <h3>Clipboard Sync &amp; Live Chat</h3>
+            <p>Instant bidirectional text clipboard sharing with loop protection alongside an integrated real-time session chat panel.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">🔁</div>
+            <h3>Auto-Reconnect &amp; History</h3>
+            <p>Automatic signaling reconnection with exponential backoff after brief drops, plus full local connection history logs.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">🛡️</div>
+            <h3>Direct LAN + Secure Relay</h3>
+            <p>Automatically pairs endpoints via direct encrypted transport on LAN or the zero-knowledge WebSocket relay server over the internet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2>Connect in 4 Simple Steps</h2>
+          <p>No complicated firewall setup, no hidden background agents, no guesswork.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Launch Arham Connect</h3>
+            <p>Open Arham Connect on both Windows computers to receive your unique 9-digit Partner ID and one-time password.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Share Credentials Securely</h3>
+            <p>Copy your Partner ID and temporary password and share them only with the person you want to connect with.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Explicit Consent Approval</h3>
+            <p>Your PC proves the password via zero-knowledge HMAC and displays an explicit approval dialog where you choose permissions.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Control &amp; Collaborate</h3>
+            <p>Share screens, assist in real time, chat, sync clipboard, transfer files, and terminate the session anytime in one click.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="security-grid">
+          <div>
+            <span class="eyebrow">SECURITY FIRST</span>
+            <h2>Built on Transparency &amp; Zero-Knowledge Encryption</h2>
+            <p class="lead">
+              Unlike risky remote tools, Arham Connect never hides active sessions and never sends your password to the signaling server.
+            </p>
+            <ul class="check-list">
+              <li><strong>Zero-Plaintext Authentication:</strong> PBKDF2-SHA256 (100,000 iterations) + constant-time HMAC-SHA256 challenge-response.</li>
+              <li><strong>End-to-End Encryption:</strong> Ephemeral ECDH P-256 key exchange with HKDF-SHA256 and AES-256-GCM framing with replay protection.</li>
+              <li><strong>Explicit Consent Required:</strong> Every incoming connection shows a clear modal dialog with Allow, View-Only, or Deny options.</li>
+              <li><strong>Always-Visible Host Banner:</strong> An on-top session indicator shows who is connected, live permission toggles, and a prominent Stop button.</li>
+              <li><strong>Emergency Disconnect Hotkey:</strong> Press <code>Ctrl + Alt + Shift + Esc</code> on the host PC to immediately end remote control.</li>
+              <li><strong>File Transfer Guardrails:</strong> Path traversal sanitization, executable/double-extension detection, magic-byte checks, and SHA-256 verification.</li>
+            </ul>
+          </div>
+          <div class="security-card">
+            <h3>No Stealth. No Backdoors.</h3>
+            <p>Arham Connect strictly prohibits hidden access, silent installation, or unattended access without explicit user configuration and consent.</p>
+            <div class="cipher-badge">
+              <span>Key Exchange</span>
+              <strong>ECDH P-256</strong>
+            </div>
+            <div class="cipher-badge">
+              <span>Session Cipher</span>
+              <strong>AES-256-GCM</strong>
+            </div>
+            <div class="cipher-badge">
+              <span>Password KDF</span>
+              <strong>PBKDF2-SHA256</strong>
+            </div>
+            <div class="cipher-badge">
+              <span>File Integrity</span>
+              <strong>SHA-256 Verified</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section section-navy" id="download">
+      <div class="container">
+        <div class="download-box">
+          <div>
+            <span class="eyebrow light">DOWNLOAD</span>
+            <h2>Get Arham Connect for Windows</h2>
+            <p>Fast, clean 64-bit installer for Windows 10 and Windows 11 with Desktop shortcut, Start Menu entry, and full uninstall support.</p>
+            <ul class="download-meta">
+              <li>Version: <strong id="dlVersion">1.0.0</strong></li>
+              <li>Platform: <strong>Windows 10 / 11 (x64)</strong></li>
+              <li>File Size: <strong id="dlSize">Ready when installer is built</strong></li>
+              <li>Publisher: <strong>Arham Khan</strong></li>
+            </ul>
+            <div class="hero-actions">
+              <a id="downloadBtn" href="/downloads/ArhamConnect-Setup-1.0.0-x64.exe" class="btn btn-white btn-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Windows Installer (.exe)
+              </a>
+            </div>
+            <p class="dl-note" id="dlStatusNote"></p>
+          </div>
+          <div class="download-visual">
+            <img src="assets/arham-logo.png" alt="Arham Connect" class="dl-logo" />
+            <div class="dl-badge">v1.0.0 • x64</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="eyebrow">CONTACT ME</span>
+            <h2>Need Support or Custom Enterprise Setup?</h2>
+            <p>Reach out directly to the creator of Arham Connect on WhatsApp for questions, feedback, deployment help, or custom branding.</p>
+            <div class="creator-block">
+              <div>
+                <span class="creator-label">Created By</span>
+                <strong class="creator-name">Arham Khan</strong>
+              </div>
+              <div>
+                <span class="creator-label">WhatsApp Contact</span>
+                <strong class="creator-name">+16064126131</strong>
+              </div>
+            </div>
+            <p class="passion-quote">“Developed with passion by Arham Khan.”</p>
+            <a href="https://wa.me/16064126131" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+              <svg width="22" height="22" viewBox="0 0 32 32" fill="currentColor"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.347.613 4.64 1.773 6.653L2.667 29.333l6.853-1.747a13.28 13.28 0 0 0 6.484 1.68h.005c7.36 0 13.324-5.973 13.324-13.333 0-3.56-1.386-6.907-3.904-9.427a13.24 13.24 0 0 0-9.425-3.84zm0 24.33h-.004a11.08 11.08 0 0 1-5.653-1.547l-.405-.24-4.067 1.04 1.085-3.96-.264-.419a11.05 11.05 0 0 1-1.693-5.867c0-6.115 4.976-11.09 11.093-11.09 2.96 0 5.744 1.155 7.837 3.25a11.02 11.02 0 0 1 3.243 7.84c-.003 6.115-4.98 11.093-11.172 11.093zm6.083-8.305c-.333-.167-1.973-.973-2.28-1.085-.304-.112-.525-.167-.747.167-.221.333-.86 1.085-1.053 1.307-.195.221-.389.25-.723.083-.333-.167-1.408-.52-2.683-1.656-.992-.885-1.661-1.979-1.856-2.312-.195-.333-.021-.513.147-.68.149-.149.333-.389.5-.584.167-.195.221-.333.333-.555.112-.221.056-.416-.028-.584-.083-.167-.747-1.8-1.024-2.464-.269-.648-.544-.56-.747-.571-.192-.008-.416-.011-.637-.011-.221 0-.584.083-.891.416-.304.333-1.165 1.139-1.165 2.776 0 1.637 1.192 3.221 1.357 3.443.167.221 2.347 3.584 5.685 5.027.795.344 1.416.549 1.899.701.797.253 1.523.219 2.096.133.64-.096 1.973-.805 2.251-1.584.277-.779.277-1.445.195-1.584-.083-.139-.304-.221-.637-.389z"/></svg>
+              Chat on WhatsApp (+16064126131)
+            </a>
+          </div>
+          <div class="contact-badge-side">
+            <img src="assets/arham-logo.png" alt="Arham Connect" />
+            <h3>ARHAM CONNECT</h3>
+            <p>Connect. Control. Collaborate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container about-box">
+        <span class="eyebrow">ABOUT</span>
+        <h2>Designed for Trust, Speed, and Simplicity</h2>
+        <p>
+          Arham Connect is a modern Windows remote desktop solution crafted with a clean Royal Blue identity,
+          built on .NET 10, ASP.NET Core SignalR, SQLite, ECDH P-256 + AES-256-GCM end-to-end encryption,
+          and native Win32 screen capture &amp; input APIs.
+        </p>
+        <p class="about-credit">Created &amp; Maintained by <strong>Arham Khan</strong> • WhatsApp: <a href="https://wa.me/16064126131">+16064126131</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/arham-logo.png" alt="" width="28" height="28" />
+        <span><strong>ARHAM CONNECT</strong> — Connect. Control. Collaborate.</span>
+      </div>
+      <div class="footer-copy">© 2026 Arham Connect • Developed with passion by Arham Khan.</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

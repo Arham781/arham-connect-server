@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ArhamConnect.Core</AssemblyName>
+    <RootNamespace>ArhamConnect.Core</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Arham Khan</Authors>
+    <Company>Arham Connect</Company>
+    <Product>Arham Connect</Product>
+    <Description>Core protocol, cryptography, validation, and data models for Arham Connect remote desktop.</Description>
+  </PropertyGroup>
+</Project>
