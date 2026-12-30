@@ -140,17 +140,26 @@ app.MapGet("/api/download/info", (IWebHostEnvironment env, IConfiguration config
 {
     string fileName = "ArhamConnect-Setup-1.0.0-x64.exe";
     string path = Path.Combine(env.WebRootPath ?? "wwwroot", "downloads", fileName);
-    bool exists = File.Exists(path);
-    long size = exists ? new FileInfo(path).Length : 0;
+    bool existsLocally = File.Exists(path);
+    string? configuredUrl = config["ArhamConnect:InstallerDownloadUrl"];
+    long configuredSize = config.GetValue<long>("ArhamConnect:InstallerSizeBytes", 0);
+
+    bool isExternalUrl = !string.IsNullOrWhiteSpace(configuredUrl) &&
+                         (configuredUrl.StartsWith("https://", StringComparison.OrdinalIgnoreCase) ||
+                          configuredUrl.StartsWith("http://", StringComparison.OrdinalIgnoreCase));
+
+    bool available = existsLocally || isExternalUrl;
+    long size = existsLocally ? new FileInfo(path).Length : configuredSize;
+    string? url = existsLocally ? $"/downloads/{fileName}" : (isExternalUrl ? configuredUrl : null);
 
     return Results.Ok(new
     {
-        available = exists,
+        available,
         fileName,
         version = config["ArhamConnect:LatestClientVersion"] ?? BrandConstants.Version,
         platform = "Windows 10 / 11 (64-bit)",
         sizeBytes = size,
-        downloadUrl = exists ? $"/downloads/{fileName}" : null
+        downloadUrl = url
     });
 });
 
